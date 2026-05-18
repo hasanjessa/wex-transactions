@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.wex.transactions.controller.PurchaseTransactionControllerTest
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.604 s -- in com.wex.transactions.controller.PurchaseTransactionControllerTest

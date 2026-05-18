@@ -1,0 +1,13 @@
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\client\TreasuryExchangeRateClient.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\service\PurchaseTransactionService.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\exception\GlobalExceptionHandler.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\exception\TransactionNotFoundException.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\entity\PurchaseTransaction.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\controller\PurchaseTransactionController.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\exception\ExchangeRateNotFoundException.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\repository\PurchaseTransactionRepository.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\dto\ConvertedTransactionResponse.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\dto\CreateTransactionRequest.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\dto\TransactionResponse.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\config\AppConfig.java
+c:\Users\hnjes\projects\wex-transactions\src\main\java\com\wex\transactions\WexTransactionsApplication.java
